@@ -1,0 +1,57 @@
+{
+  "site": {
+    "name": "BuffCowLand",
+    "tagline": "System Status",
+    "description": "Real-time status monitoring for BCL infrastructure",
+    "logo": "🐄"
+  },
+  "services": [
+    {
+      "id": "api",
+      "name": "API Server",
+      "url": "https://api.httpsbuffcowland.in/health",
+      "description": "Core BCL API — routing, auth, account management",
+      "expectedStatus": 200,
+      "group": "Core",
+      "timeout": 10000
+    },
+    {
+      "id": "account",
+      "name": "Account System",
+      "url": "https://account.httpsbuffcowland.in",
+      "description": "User login, registration & profiles",
+      "expectedStatus": 200,
+      "group": "Core",
+      "timeout": 10000
+    },
+    {
+      "id": "storefront",
+      "name": "Storefront",
+      "url": "https://httpsbuffcowland.in",
+      "description": "Main BCL website & storefront",
+      "expectedStatus": 200,
+      "group": "Core",
+      "timeout": 10000
+    },
+    {
+      "id": "video-cdn",
+      "name": "Video CDN",
+      "url": "https://live.httpsbuffcowland.in",
+      "description": "HLS live & VOD delivery network",
+      "expectedStatus": 200,
+      "group": "Media",
+      "timeout": 12000
+    },
+    {
+      "id": "live-ingest",
+      "name": "Live Ingest",
+      "url": "https://live-connect.httpsbuffcowland.in",
+      "description": "OBS WHIP/RTMP stream ingest endpoint",
+      "expectedStatus": 200,
+      "group": "Media",
+      "timeout": 12000
+    }
+  ],
+  "refreshInterval": 30,
+  "historyLength": 90
+}
